@@ -31,7 +31,7 @@
 </script>
 
 <div style:background-image={`linear-gradient(${window.innerWidth < 640 ? '180deg' : '90deg'}, rgb(${bolts * 16 + zaps}, 161, 0), rgb(50, ${zaps * 16 + sparks}, 214), rgb(246, 113, ${sparks * 16 + charges}))`}>
-  <h1>{timeString}</h1>
+  <span role="timer" aria-label="Current Lightning Time" data-nosnippet>{timeString}</span>
 </div>
 
 <style>
@@ -44,17 +44,11 @@
     align-items: center;
     font-variant-numeric: tabular-nums;
   }
-  h1 {
-    font-size: 6rem;
+  [role="timer"] {
+    font-size: clamp(1rem, 15vw, 6rem);
+    font-weight: bold;
     line-height: 1.1;
-    font-family: 'Space Mono';
-  }
-  @media only screen and (max-width: 640px) {
-    h1 {
-      font-size: 4rem;
-      line-height: 1.1;
-      font-family: 'Space Mono';
-    }
+    font-family: 'Space Mono', monospace;
   }
 
   @font-face {
