@@ -2,58 +2,18 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lightning Time | Purdue Hackers hexadecimal clock</title>
     <meta name="description" content="Read your local time on the Purdue Hackers hexadecimal clock. Lightning Time splits each day into 16 parts, then 16 again, and turns the digits into colors." />
     <link rel="canonical" href="https://time.purduehackers.com/" />
     <meta property="og:title" content="Lightning Time | Purdue Hackers hexadecimal clock" />
-    <meta property="og:description" content="See the time in base 16 and find out how Purdue Hackers turned a clock into a color gradient." />
+    <meta property="og:description" content="Read your local time in base 16 on the Purdue Hackers clock. Watch the gradient change as the digits advance." />
     <meta property="og:url" content="https://time.purduehackers.com/" />
     <meta property="og:type" content="website" />
-    <style>
-      body { margin: 0; font-family: 'Space Mono', monospace; }
-      details {
-        position: fixed;
-        z-index: 1;
-        bottom: max(1rem, env(safe-area-inset-bottom));
-        left: 50%;
-        transform: translateX(-50%);
-        box-sizing: border-box;
-        width: max-content;
-        max-width: min(32rem, 92vw);
-        max-height: 80vh;
-        overflow: auto;
-        padding: .55rem .9rem;
-        background: rgb(255 255 255 / 88%);
-        color: #141414;
-        border-radius: .4rem;
-        line-height: 1.5;
-      }
-      h1 { display: inline; font-size: 1rem; }
-      summary { cursor: pointer; }
-      p { margin: .6em 0; }
-      a { color: inherit; }
-    </style>
   </head>
-  <body>
-    <main>
-      <div id="app"></div>
-      <details>
-        <summary><h1>What is Lightning Time?</h1></summary>
-        <p>
-          Lightning Time is a hexadecimal clock made by
-          <a href="https://www.purduehackers.com/">Purdue Hackers</a>.
-          We split the day into 16 equal parts, then divide each part by 16 again.
-          Midnight is 0~0~0 and noon is 8~0~0 in your local time.
-        </p>
-        <p>
-          <a href="https://blog.purduehackers.com/posts/lightning-time">How the digits become colors</a>
-          · <a href="https://blog.purduehackers.com/posts/sign">Our physical clock</a>
-        </p>
-      </details>
-      <noscript>Enable JavaScript to see the live clock.</noscript>
-    </main>
+  <body style="margin: 0px">
+    <div id="app"></div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
